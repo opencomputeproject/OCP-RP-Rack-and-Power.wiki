@@ -1,6 +1,6 @@
 # Welcome to the OCP Rack and Power Project WIKI!
 
-*Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [OCP Policies](http://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.*
+*Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [OCP Policies](http://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.*
 
 This project if focused on optimizing all of the infrastructure that IT gear uses for very large scale deployments.
 
