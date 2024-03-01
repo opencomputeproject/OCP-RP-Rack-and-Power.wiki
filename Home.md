@@ -60,6 +60,8 @@ This project meets on the second Wednesday of every month from 12-1pm EST (pleas
 
 ### Recordings from Past Calls
 
+* [Feb 14, 2024](https://www.youtube.com/watch?v=NSd_b7ftbbU)
+* [Jan 10, 2024](https://www.youtube.com/watch?v=FlARuq2IoV0)
 * [November 8th, 2023](https://opencompute-org.zoom.us/rec/play/Y_gXETV1RTuu7XJATMkCBaN_NCXWlG2ACQUxyLxYLtVe2o8xH-dUOl_-Zh6chp6eEVnxwAJu94eTvR8.P0a0JiYgfE74e0Gy?canPlayFromShare=true&from=my_recording&continueMode=true&pwd=F_8mqxqySc4OJlzu29-oFMOAQk-8_uE3&componentName=rec-play&originRequestUrl=https%3A%2F%2Fopencompute-org.zoom.us%2Frec%2Fshare%2FbvoTInlq5ulwa2wXWVdKEB8-WGPuua71fNwQxI69cWI1wP5dIr1XWruSRIL907MI.KJdwf9txNmNCuxaK%3Fpwd%3DF_8mqxqySc4OJlzu29-oFMOAQk-8_uE3)
 * [August 2nd, 2023](https://www.youtube.com/watch?v=3vPjSNNaKLo)
 * [July 12, 2023](https://www.youtube.com/watch?v=kpRDhhmAAJg)
