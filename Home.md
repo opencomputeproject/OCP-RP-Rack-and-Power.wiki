@@ -60,12 +60,15 @@ This project meets on the second Wednesday of every month from 12-1pm EST (pleas
 
 ### Recordings from Past Calls
 
-
 * [Feb 14, 2024](https://www.youtube.com/watch?v=NSd_b7ftbbU)
 * [Jan 10, 2024](https://www.youtube.com/watch?v=FlARuq2IoV0)
 * [Dec 13, 2023](https://www.youtube.com/watch?v=SbzsxF2oYPk) 
 * [Nov 08, 2023](https://www.youtube.com/watch?v=9G7LP5Ey62g)
-
+* [Oct 25, 2023](https://www.youtube.com/watch?v=Zg8ybxFh0zM)
+* [Oct 11, 2023](https://www.youtube.com/watch?v=GQiY_MkBgUU)
+* [Sep 27, 2023](https://www.youtube.com/watch?v=feyL967YOtk)
+* [Sep 13, 2023](https://www.youtube.com/watch?v=6JSn_yEfGpc)
+* [Aug 30, 2023](https://www.youtube.com/watch?v=WhWFQPcZ7aQ)
 * [August 2nd, 2023](https://www.youtube.com/watch?v=3vPjSNNaKLo)
 * [July 12, 2023](https://www.youtube.com/watch?v=kpRDhhmAAJg)
 * [July 6, 2023](https://www.youtube.com/watch?v=VZwugU0PX4g)
