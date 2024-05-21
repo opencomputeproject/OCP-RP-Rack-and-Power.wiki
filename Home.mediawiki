@@ -1,5 +1,6 @@
 <img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/4c41f4f14b025291948198d5dd9b6e2ddbc0e707.png" width="125" alt="Rack &amp; Power project logo" />
 
+[[File:OCP_RandP.jpg|right]]
 ==WELCOME==
 :Welcome to the OCP Rack and Power Project.
 
