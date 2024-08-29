@@ -1,6 +1,5 @@
 <img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/4c41f4f14b025291948198d5dd9b6e2ddbc0e707.png" width="125" alt="Rack &amp; Power project logo" />
 
-[[File:OCP_RandP.jpg|right]]
 ==WELCOME==
 :Welcome to the OCP Rack and Power Project.
 
@@ -47,11 +46,13 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 :- [http://www.opencompute.org/projects/rack-and-power/ OCP website]
 :- [http://opencompute.org/projects/projects-calendar/ OCP Calendar]
 
+==OCP Marketplace==
+* [https://www.opencompute.org/products?cloud_products%5BrefinementList%5D%5Bhardware.categories.Rack%20%26%20Power%5D%5B0%5D=Rack%20%26%20Power&cloud_products%5BrefinementList%5D%5Bhardware.categories.Rack%20%26%20Power%5D%5B1%5D=Adapter%20Kits&cloud_products%5BrefinementList%5D%5Bhardware.categories.Rack%20%26%20Power%5D%5B2%5D=Power%20Shelf&cloud_products%5BrefinementList%5D%5Bhardware.categories.Rack%20%26%20Power%5D%5B3%5D=Open%20Rack%20v3%20%28ORv3%29&cloud_products%5BrefinementList%5D%5Bhardware.categories.Rack%20%26%20Power%5D%5B4%5D=PSU%20%28Power%20Supply%20Unit%29&cloud_products%5BrefinementList%5D%5Bhardware.categories.Rack%20%26%20Power%5D%5B5%5D=Open%20Rack%20v2%20%28ORv2%29&cloud_products%5BrefinementList%5D%5Bhardware.categories.Rack%20%26%20Power%5D%5B6%5D=BBU%20%28Battery%20Backup%20Unit%29&cloud_products%5BrefinementList%5D%5Bhardware.categories.Rack%20%26%20Power%5D%5B7%5D=BCU%20%28Battery%20Control%20Unit%29&cloud_products%5BrefinementList%5D%5Bhardware.categories.Rack%20%26%20Power%5D%5B8%5D=RMU%20%28Remote%20Management%20Unit%29 Rack &amp; Power Products]
+
 ==Specifications and Design files==
 
 :The community involved in the Rack & Power Project has created several standards and specifications to help with developing new products.  
 :All of the files are available to be viewed and downloaded on the [http://www.opencompute.org/wiki/Open_Rack/SpecsAndDesigns '''Specifications and Designs page here'''.]
-
 
 ==Regular Project Calls==
 This project meets on the second Wednesday of every month from 12-1pm EST (please check the call calendar on the OCP website for the latest time and call-in info). You can also subscribe to the Rack and Power mailing list to keep updated.
@@ -60,6 +61,8 @@ This project meets on the second Wednesday of every month from 12-1pm EST (pleas
 
 ===Recordings from Past Calls===
 
+:- [https://www.youtube.com/watch?v=xfYqCqvGnAc Aug 14, 2024]
+:- [https://www.youtube.com/watch?v=ZRRCHs4J8_Q Jun 12, 2024]
 :- [https://www.youtube.com/watch?v=iB09BfL6FKY May 08, 2024]
 :- [https://www.youtube.com/watch?v=wbrGRNNb5zw Mar 13, 2024]
 :- [https://www.youtube.com/watch?v=NSd_b7ftbbU Feb 14, 2024]
