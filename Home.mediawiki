@@ -30,9 +30,9 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 
 ==Project Leadership==
 
-===Incubation Committee Representative===
+===Steering Committee Representative===
 
-:- [mailto:goparame@microsoft.com Gopa Parameswan] (Microsoft)
+:- [mailto:harsha.bojja Harsha Bojja] (Microsoft)
 
 ===Project Leads===
 
@@ -54,6 +54,11 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 :The community involved in the Rack & Power Project has created several standards and specifications to help with developing new products.  
 :All of the files are available to be viewed and downloaded on the [http://www.opencompute.org/wiki/Open_Rack/SpecsAndDesigns '''Specifications and Designs page here'''.]
 
+
+
+==Rack and Power Project Roadmap==
+: [https://docs.google.com/presentation/d/1fBJi9lddMgHfhN8m-5WbXYLKQCQhG9xZ/edit?usp=sharing&ouid=104727018165459345315&rtpof=true&sd=true Roadmap]
+
 ==Regular Project Calls==
 This project meets on the second Wednesday of every month from 12-1pm EST (please check the call calendar on the OCP website for the latest time and call-in info). You can also subscribe to the Rack and Power mailing list to keep updated.
 
@@ -61,6 +66,20 @@ This project meets on the second Wednesday of every month from 12-1pm EST (pleas
 
 ===Recordings from Past Calls===
 
+:- [https://www.youtube.com/watch?v=fQCLe-04r2o May 21, 2025]
+:- [https://www.youtube.com/watch?v=JQpYFHFG8_c May 14, 2025]
+:- [https://www.youtube.com/watch?v=LctwQl7cSQE May 07, 2025]
+:- [https://www.youtube.com/watch?v=gLyhoo-rcxA Apr 23, 2025]
+:- [https://www.youtube.com/watch?v=AE5im13mTzg Apr 09, 2025]
+:- [https://www.youtube.com/watch?v=sU_XhBweX9I Mar 26, 2025]
+:- [https://www.youtube.com/watch?v=nOpZXIe_wxc Mar 12, 2025]
+:- [https://www.youtube.com/watch?v=G0OFSNBPpOE Feb 12, 2025]
+:- [https://www.youtube.com/watch?v=BjFbeDPulvs Jan 29, 2025]
+:- [https://www.youtube.com/watch?v=hZcVy9SQ6To Jan 08, 2025]
+:- [https://www.youtube.com/watch?v=IEvY3UGQYWg Dec 11, 2024]
+:- [https://www.youtube.com/watch?v=vM1FLZ_2Nwg Dec 04, 2024]
+:- [https://www.youtube.com/watch?v=8am2yJGItx8 Nov 06, 2024]
+:- [https://www.youtube.com/watch?v=kH8YK9HOKGI Oct 09, 2024]
 :- [https://www.youtube.com/watch?v=QPOB5Z5QXmE Sep 11, 2024]
 :- [https://www.youtube.com/watch?v=xfYqCqvGnAc Aug 14, 2024]
 :- [https://www.youtube.com/watch?v=ZRRCHs4J8_Q Jun 12, 2024]
