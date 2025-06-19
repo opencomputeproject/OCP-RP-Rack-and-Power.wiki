@@ -65,7 +65,8 @@ This project meets on the second Wednesday of every month from 12-1pm EST (pleas
 :- [https://www.opencompute.org/projects/rack-and-power Call Calendar]
 
 ===Recordings from Past Calls===
-
+:- [https://www.youtube.com/watch?v=2sACpXeROQw Jun 18, 2025]
+:- [https://www.youtube.com/watch?v=jAlyLwFzboc Jun 11, 2025]
 :- [https://www.youtube.com/watch?v=fQCLe-04r2o May 21, 2025]
 :- [https://www.youtube.com/watch?v=JQpYFHFG8_c May 14, 2025]
 :- [https://www.youtube.com/watch?v=LctwQl7cSQE May 07, 2025]
